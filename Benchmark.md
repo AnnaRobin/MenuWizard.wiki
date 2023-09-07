@@ -1,4 +1,5 @@
-1. [Menu Maker](https://menumaker.fr/)
+1. [Menu Maker](https://menumaker.fr/)<img src="(https://menumaker.fr/img/logo.png" width="100" alt="Smiley face">
+
 * MenuMaker suggests personalized menus based on our tastes and desires
 * The shopping list is automatically generated and can be printed or used directly on the smartphone
 

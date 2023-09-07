@@ -1,1 +1,6 @@
 1. [Menu Maker](https://menumaker.fr/)
+* MenuMaker suggests personalized menus based on our tastes and desires
+* The shopping list is automatically generated and can be printed or used directly on the smartphone
+
+2. [On mange quoi ce soir](https://onmange.quoicesoir.fr/3366-des-oeufs-brouilles-a-la-vache-qui-rit)
+* a meal idea suggestion engine

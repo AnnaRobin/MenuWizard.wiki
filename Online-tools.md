@@ -1,14 +1,14 @@
-## Personae : 
+## Personae 
 [Xtensio](https://xtensio.com/)
 
-## Sitemap : 
+## Sitemap 
 [Gloomaps](https://www.gloomaps.com/)
 
-## Wireframe : 
+## Wireframe 
 [Balsamiq](https://balsamiq.cloud/#)
 
-## Logo : 
+## Logo 
 [Hatchful](https://www.shopify.com/fr/outils/createur-de-logo)
 
-## Diagrams : 
+## Diagrams 
 [Visual Paradigm](https://online.visual-paradigm.com/fr/)

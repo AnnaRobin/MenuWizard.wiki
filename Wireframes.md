@@ -1,1 +1,2 @@
 <img src="https://github.com/AnnaRobin/MenuWizard/blob/main/recipe%201.2.png">
+<img src="https://github.com/AnnaRobin/MenuWizard/blob/main/add%20recipe%20-%20ingredients.pdf">
